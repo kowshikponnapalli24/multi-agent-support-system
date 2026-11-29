@@ -1,0 +1,19 @@
+Returns and Refunds Policy
+
+Customers may request a return within 30 days of delivery for eligible unused products in original packaging. Some categories may be excluded. A refund is initiated after the returned item is received and inspected. Refund processing time depends on the payment provider and may take 5 to 10 business days after approval. Customers should keep their order ID and return confirmation.
+
+Shipping and Delivery
+
+Standard delivery typically takes 3 to 7 business days after dispatch. Delivery estimates are not guarantees and may be affected by location, weather, or carrier delays. A shipping confirmation email normally includes tracking information. If tracking has not updated for more than 48 hours, customers should contact support with their order ID.
+
+Order Confirmation
+
+An order confirmation email is normally sent after a successful purchase. Customers should check spam or junk folders and confirm that the email address entered at checkout is correct. If no confirmation arrives within 30 minutes, customers should contact support with the purchase date and payment reference. The support assistant cannot look up live order records.
+
+Account and Password Help
+
+To reset a password, use the Forgot Password link on the sign-in page. Enter the email address registered to the account and follow the password reset link. If the email does not arrive, check spam or junk folders and verify the email address. Never share passwords or one-time verification codes with anyone.
+
+Technical Troubleshooting
+
+If the website or app is not working, first check the internet connection, restart the app, and install available updates. If the issue continues, clear the app cache where supported and try signing in again. When contacting technical support, provide the device type, operating system, app version, exact error message, and steps that reproduce the problem.

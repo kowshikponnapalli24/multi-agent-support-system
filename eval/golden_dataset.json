@@ -1,0 +1,7 @@
+[
+  {"query":"What is the return policy?","expected_agent":"faq","expected_source":"returns.txt"},
+  {"query":"My order has not arrived. How do I track delivery?","expected_agent":"order","expected_source":"returns.txt"},
+  {"query":"I want to return an item and request a refund.","expected_agent":"order","expected_source":"returns.txt"},
+  {"query":"I have complained several times and want a manager.","expected_agent":"escalation","expected_source":null},
+  {"query":"The app crashes when I try to sign in.","expected_agent":"technical","expected_source":null}
+]

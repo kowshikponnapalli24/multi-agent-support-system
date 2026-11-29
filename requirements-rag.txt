@@ -1,0 +1,2 @@
+# Required for true semantic embedding retrieval (downloads model on first run).
+sentence-transformers>=3.3
